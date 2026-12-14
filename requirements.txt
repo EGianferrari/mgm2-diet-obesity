@@ -1,0 +1,15 @@
+# Versions used in the thesis (Python 3.13 on Google Colab; Python 3.12 for notebook 10)
+redbiom==0.3.9
+biom-format==2.1.18
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+torch==2.14.1
+microformer-mgm2==2.1.1
+numpy
+scipy
+h5py
+shap
+matplotlib
+huggingface_hub
+# vsearch (notebook 09) is a command-line tool, installed separately (e.g. apt-get install vsearch)
